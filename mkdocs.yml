@@ -1,0 +1,10 @@
+site_name: Suzhou Yinghanni CNC Turn-Mill & Metrology Manual
+site_description: Engineering DFM specifications for liquid cooling connectors, ISO 7 cleanroom semiconductor parts, 461-machine fleet, and ZEISS CMM metrology.
+site_author: Suzhou Yinghanni Precision Machinery Co., Ltd.
+theme:
+  name: readthedocs
+nav:
+  - Overview: index.md
+  - Liquid Cooling Turn-Mill DFM: liquid-cooling-turn-mill.md
+  - Semiconductor ISO 7 Cleanroom: semiconductor-iso7-cleanroom.md
+  - 461-Machine Fleet & ZEISS CMM: equipment-cmm-schedule.md
